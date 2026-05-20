@@ -42,7 +42,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroSplitDoubleCarousel
-      background={{ variant: "glowing-orb" }}
+      background={{ variant: "sparkles-gradient" }}
       title="Redefining Mobile Gaming"
       description="Discover a curated universe of immersive games and high-performance apps built for your device."
       leftCarouselItems={[
@@ -180,7 +180,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactText
       useInvertedBackground={false}
-      background={{ variant: "glowing-orb" }}
+      background={{ variant: "sparkles-gradient" }}
       text="Get in touch with us for partnerships and support."
       buttons={[
         { text: "Email Us", href: "mailto:support@auroraappworks.com" }
